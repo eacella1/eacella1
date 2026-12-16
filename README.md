@@ -41,15 +41,6 @@ Here are some ideas to get you started:
 
 <br/>
 
-## Projects
-
-| 프로젝트 | 설명 | 담당 | 스택 |
-| :--- | :--- | :--- | :--- |
-| **[TAGO](https://github.com/[eacella1]/[TAGO](https://github.com/eacella1/TAGO))** | 실시간 KTX 열차 예매 및 대기열 시스템 | 팀장 · Redisson 분산 락 동시성 제어, 결제 멱등성(SETNX), SSE 실시간 좌석, 3-Tier 아키텍처 및 k6 부하 테스트 | Spring Boot, React, PostgreSQL, Redis, Docker, Nginx |
-| **[YA900](https://github.com/[eacella1]/[https://github.com/eacella1/YA900])** | 야구 경기 데이터 및 팬 커뮤니티 웹 서비스 | 백엔드 API 설계, 파일 업로드 및 MyBatis 동적 쿼리, DB 모델링 | Spring MVC, Oracle |
-
-<br/>
-
 ## Stats
 
 <div align="center">
