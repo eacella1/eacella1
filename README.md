@@ -1,4 +1,4 @@
-## Hi there 👋
+## Welcome! 👋
 
 <!--
 **eacella1/eacella1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,72 +15,44 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## 백엔드 개발자 이웅입니다.
-
-현장의 문제를 기술로 해결하고, 대용량 트래픽 환경에서도 안정적인 시스템을 설계하는 백엔드 개발자입니다.  
-학습한 CS 지식과 프로젝트 트러블슈팅 과정을 꾸준히 기록하고 공유합니다.
-
-<br/>
-
-### 🛠 Tech Stack
-
-**Backend**
-<p>
-  <img src="https://img.shields.io/badge/Java_21-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot_4.0-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Legacy-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MyBatis-000000?style=for-the-badge&logo=mybatis&logoColor=white"/>
-</p>
-
-**Database & Cache**
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL_16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis_7-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-</p>
-
-**Infra & Tools**
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS_EC2-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:162238,100:1a2a47&height=180&section=header&text=Hi,%20I'm%20Woong%20Lee&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=BACKEND%20DEVELOPER%20·%20JAVA%20/%20SPRING&descSize=16&descAlignY=68&descColor=8ab4f8&stroke=2c4c7c&strokeWidth=2" />
+  <br/>
+  <a href="mailto:eacella1@gmail.com">
+    <img src="https://img.shields.io/badge/eacella1@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" />
+  </a>
+</div>
 
 <br/>
 
-### 🚀 Projects
+## Tech Stacks
 
-#### 1. TAGO - 실시간 KTX 열차 예매 시스템
-> **기간:** 2026.11.16 ~ 2026.12.09 (4인 팀 프로젝트 / 팀장)  
-> **기술 스택:** Java 21, Spring Boot 4.0, MyBatis, PostgreSQL 16, Redis 7, React 19, Nginx, Docker Compose, AWS EC2  
-> **링크:** [GitHub Repository](https://github.com/[깃허브_아이디]/[TAGO_리포지토리명])
+**Backend**  
+<img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat&logo=spring&logoColor=white"/> <img src="https://img.shields.io/badge/MyBatis-000000?style=flat&logo=mybatis&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
 
-* **대기열 및 트래픽 제어:** Redis `ZSet`과 `INCR`을 활용한 실시간 진입 대기열 구현으로 순간 트래픽 폭주 방어
-* **동시성 제어 및 결제 정합성:** Redisson 분산 락으로 좌석 중복 선점을 방지하고, Redis `SETNX` 기반 멱등성 키를 적용해 중복 결제 차단
-* **실시간 좌석 동기화:** SSE(Server-Sent Events)를 도입해 다수 사용자 간 좌석 상태 변경 실시간 반영
-* **아키텍처 및 부하 테스트:** Web·Cache·DB를 분리한 3-Tier 아키텍처 구성 및 Nginx 리버스 프록시 적용, `k6`·`Prometheus`·`Grafana`를 활용한 병목 지점 검증 및 개선
+**Frontend**  
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/>
 
-<br/>
+**Infra / Deploy**  
+<img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat&logo=amazonaws&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white"/> <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat&logo=apachetomcat&logoColor=black"/>
 
-#### 2. YA900 - 야구 데이터 및 커뮤니티 웹 서비스
-> **기간:** 2026.09.16 ~ 2026.10.20 (팀 프로젝트)  
-> **기술 스택:** Java, Spring Legacy, Oracle DB  
-> **링크:** [GitHub Repository](https://github.com/[깃허브_아이디]/[YA900_리포지토리명])
-
-* Spring MVC 패턴 기반의 백엔드 API 설계 및 비즈니스 로직 구현
-* Oracle DB 데이터 모델링 및 서비스 주요 조회 쿼리 작성
+**Tools**  
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white"/> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white"/>
 
 <br/>
 
-### 📚 Education & Certification
-* **한국정보교육원** | Java 풀스택 및 생성형 AI 서비스 개발 과정 수료 (2026.06 ~ 2026.12)
-* **SQLD (SQL 개발자)** | 한국데이터산업진흥원 (2026.11 응시)
+## Projects
+
+| 프로젝트 | 설명 | 담당 | 스택 |
+| :--- | :--- | :--- | :--- |
+| **[TAGO](https://github.com/[eacella1]/[TAGO])** | 실시간 KTX 열차 예매 및 대기열 시스템 | 팀장 · Redisson 분산 락 동시성 제어, 결제 멱등성(SETNX), SSE 실시간 좌석, 3-Tier 아키텍처 및 k6 부하 테스트 | Spring Boot, React, PostgreSQL, Redis, Docker, Nginx |
+| **[YA900](https://github.com/[eacella1]/[YA900])** | 야구 경기 데이터 및 팬 커뮤니티 웹 서비스 | 백엔드 API 설계, 파일 업로드 및 MyBatis 동적 쿼리, DB 모델링 | Spring MVC, Oracle |
 
 <br/>
 
-### 🔗 Links & Contact
-<p>
-  <a href="https://velog.io/@[벨로그_아이디]"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/></a>
-  <a href="mailto:[이메일_주소]"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+## Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=eacella1&show_icons=true&theme=default" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eacella1&layout=compact&theme=default" height="165" />
+</div>
